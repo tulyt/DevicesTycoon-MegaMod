@@ -1,0 +1,477 @@
+Sony
+TSMC
+3DX Audio
+Yamaha
+Namco
+Xerox
+Intel
+AMD
+ARM
+Microsoft
+Samsung
+MediaTek
+Qualcomm
+Huawei
+Apple
+Google
+PowerVR
+Adreno
+Mali
+Vivante
+Xclipse
+NVIDIA
+Exynos
+UNISOC
+HiSilicon
+Xring
+Xiaomi
+GeForce
+Maleoon
+Android
+Symbian
+Windows
+BlackBerry
+LiMo
+Maemo
+webOS
+Bada
+MeeGo
+MIUI
+EMUI
+Tizen
+Flyme OS
+Sailfish OS
+Fire OS
+Asha Platform
+Funtouch OS
+ColorOS
+Firefox OS
+Ubuntu Touch
+Smartisan OS
+OxygenOS
+KaiOS
+HydrogenOS
+HiOS
+MyOS
+JoyUI
+Magic UI
+One UI
+realme UI
+HyperOS
+MagicOS
+Nokia
+Panasonic
+Sennheiser
+Philips
+LG
+Beats
+OnePlus
+Jabra
+Linux
+Debian
+Fedora
+openSUSE
+Ubuntu
+Arch Linux
+Linux Mint
+Zorin OS
+ChromeOS
+elementary OS
+Manjaro
+Kali Linux
+SteamOS
+KaliOS
+Kirin
+JBL
+Marshall
+Razer
+HyperX
+ASUS
+EVGA
+GIGABYTE
+Inno3D
+MSI
+Palit
+PowerColor
+Sapphire
+ZOTAC
+Bose
+Audio-Technica
+Skullcandy
+beyerdynamic
+Bang & Olufsen
+AKG Acoustics
+Edifier
+Bowers & Wilkins
+Shure
+HiFiMAN Electronics
+Harman Kardon
+SteelSeries
+Pioneer
+OPPO
+vivo
+realme
+Motorola
+Meizu
+HONOR
+Lenovo
+ZTE
+DOOGEE
+nubia
+Infinix
+HTC
+Blackview
+Alcatel
+Ulefone
+OUKITEL
+Wiko
+Cubot
+Elephone
+UMIDIGI
+Coolpad
+TCL
+POCO
+Black Shark
+CHUWI
+Teclast
+HP
+Dell
+Acer
+Alienware
+Seagate
+EVO
+ColorWay
+YEPPO
+Apacer
+MEDION
+Vinga
+Fujitsu
+Dream Machines
+Amazfit
+Mobvoi
+Fossil
+Garmin
+Fitbit
+Garmin OS
+Pebble OS
+AsteroidOS
+Android Wear
+Amazfit OS
+Wear OS
+Fitbit OS
+LiteOS
+Wear OS
+RebbleOS
+MIUI Watch
+ColorOS Watch
+Zepp OS
+HarmonyOS Watch
+Tizen OS Watch
+HyperOS Watch
+BES
+JL
+Bluetrum
+Realtek
+IBM
+Alpha
+Amlogic
+Cognitive
+Neo Quantum
+Samsung Smart TV OS
+Roku OS
+TiVo OS
+Hisense Smart TV OS
+Tiva OS
+NetCast
+Net TV
+Samsung Smart Hub
+VIERA Connect
+Google TV
+Foxxum OS
+AQUOS Net+
+Tizen TV
+VIDAA
+Firefox OS TV
+Android TV
+Fire TV OS
+webOS TV
+My Home Screen
+Atmel
+E-Ride
+GigaDevice
+NXP
+Torque
+VoltDrive
+Nordic
+Espressif
+Holtek
+Sonix
+Texas Instruments
+Infineon
+Cirrus Logic
+AKM
+ESS Technology
+Sony Ericsson
+Palm
+Sharp
+NEC
+Kyocera
+Pantech
+LeEco
+Gionee
+Micromax
+Lava
+Karbonn
+Spice
+YU
+TECNO
+itel
+BLU
+BQ
+Fairphone
+Essential
+Nothing
+HMD
+REDMAGIC
+iQOO
+Redmi
+Smartisan
+Hisense
+i-mate
+Qtek
+Dopod
+E-TEN
+Toshiba
+Garmin-Asus
+Sagem
+BenQ
+BenQ-Siemens
+Archos
+Yota Devices
+Wileyfox
+Nextbit
+Vertu
+Gateway
+Packard Bell
+MSI
+VAIO
+Clevo
+Sager
+Eurocom
+Fujitsu Siemens
+Compaq
+eMachines
+Advent
+Framework
+System76
+TUXEDO
+Schenker
+ORIGIN PC
+MAINGEAR
+Eluktronics
+Jumper
+Dynabook
+GPD
+One-Netbook
+XMG
+ThundeRobot
+Machenike
+Colorful
+Amazon
+Barnes & Noble
+ViewSonic
+Jolla
+Cube
+Onda
+Prestigio
+Pebble
+Withings
+Polar
+Suunto
+TAG Heuer
+Casio
+Michael Kors
+Montblanc
+Louis Vuitton
+CMF
+Plantronics
+Jaybird
+Anker
+Bragi
+Master & Dynamic
+Libratone
+B&O Play
+Logitech
+Corsair
+Creative
+Technics
+Klipsch
+Denon
+SoundPEATS
+1MORE
+QCY
+EarFun
+TOZO
+Baseus
+Soundcore
+JVC
+Hitachi
+Mitsubishi Electric
+Sanyo
+Grundig
+Loewe
+Metz
+Thomson
+RCA
+Westinghouse
+VIZIO
+Insignia
+Magnavox
+Polaroid
+Element
+Haier
+Skyworth
+Changhong
+Konka
+Vu
+Onida
+Videocon
+Sansui
+Funai
+Vestel
+Telefunken
+Blaupunkt
+Bush
+Finlux
+Seiki
+Roku
+Razor
+Segway
+Ninebot
+Inokim
+E-TWOW
+Micro Mobility
+Unagi
+Apollo
+NIU
+OKAI
+NAVEE
+Pure Electric
+Dualtron
+Minimotors
+Kaabo
+VSETT
+Kugoo
+Kugoo Kirin
+Hiboy
+GOTRAX
+TurboAnt
+AnyHill
+Varla
+Yadea
+InMotion
+Levy
+Fluid
+Swagtron
+Glion
+Mercane
+Nanrobot
+Joyor
+AOVO
+iScooter
+iSinwheel
+ENGWE
+Ducati
+Aprilia
+Jeep
+Bugatti
+McLaren
+Cherry
+Cooler Master
+Thermaltake
+Mad Catz
+ROCCAT
+Saitek
+Trust
+Genius
+A4Tech
+Rapoo
+Ducky
+Leopold
+Filco
+Topre
+HHKB
+Das Keyboard
+Matias
+ZOWIE
+Redragon
+Bloody
+Ajazz
+Motospeed
+Varmilo
+Tesoro
+GAMDIAS
+COUGAR
+Fnatic Gear
+Royal Kludge
+Wooting
+Akko
+Keychron
+Drop
+Glorious
+EPOMAKER
+NuPhy
+Endgame Gear
+Mountain
+NZXT
+MonsGeek
+DrunkDeer
+Nintendo
+OUYA
+Valve
+Atari
+Intellivision
+SNK
+Evercade
+Analogue
+Oculus
+Meta
+PICO
+DPVR
+Pimax
+Varjo
+Bigscreen
+Lynx
+StarVR
+Marvell
+Broadcom
+Freescale
+ST-Ericsson
+Renesas
+Leadcore
+Rockchip
+Allwinner
+VIA
+Gainward
+PNY
+Leadtek
+GALAX
+Sparkle
+BFG Tech
+XFX
+HIS
+Club 3D
+Diamond Multimedia
+VisionTek
+BIOSTAR
+Manli
+Point of View
+Chaintech
+Albatron
+ECS
+Matrox
+ASRock
+Yeston
+Maxsun
+Zephyr
+GUNNIR
